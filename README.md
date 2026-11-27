@@ -1,4 +1,4 @@
-# Excel Word to PDF Converter
+# Word to PDF Converter
 
 ![Version](https://img.shields.io/badge/version-1.1-blue) ![Platform](https://img.shields.io/badge/platform-Windows-blue) ![Language](https://img.shields.io/badge/interface-Türkçe-green)
 
