@@ -2,7 +2,9 @@
 
 ![Version](https://img.shields.io/badge/version-1.1-blue) ![Platform](https://img.shields.io/badge/platform-Windows-blue) ![Language](https://img.shields.io/badge/interface-Türkçe-green)
 
-**Word PDF Dönüştürücü** — Microsoft Excel üzerinden Word belgelerini toplu olarak PDF dosyalarına dönüştüren ücretsiz bir uygulama.
+**Word PDF Dönüştürücü** — Windows için ücretsiz toplu Word PDF dönüştürme programı. DOC ve DOCX belgelerini PDF'e dönüştürür; Excel VBA yalnızca çalışma altyapısıdır. Excel dosyalarını PDF'e dönüştürmez.
+
+[Resmi tanıtım sitesi](https://hadi-excel-word-to-pdf.hadihashemi-tr.chatgpt.site)
 
 ## Türkçe
 
@@ -38,7 +40,9 @@ Kaynak Word klasörünü ve hedef PDF klasörünü seçin. Dönüştürme düğm
 
 ## English
 
-A free Windows Excel VBA utility for batch conversion of Word documents to PDF. The interface is in Turkish.
+A free batch Word to PDF converter for Windows that converts DOC and DOCX documents to PDF. Excel VBA is the underlying runtime; Excel files are not converted. The interface is in Turkish.
+
+[Official product website](https://hadi-excel-word-to-pdf.hadihashemi-tr.chatgpt.site)
 
 **Requirements:** Windows desktop Microsoft Excel and Word. Not supported on Excel Online or macOS.
 
